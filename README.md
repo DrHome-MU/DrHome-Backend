@@ -172,9 +172,4 @@ dotnet run
 
 - **Frontend (React):** https://github.com/DrHome-MU/DrHome-Frontend
 
-## 👤 Author
-
-**Khaled Mohammed** — Backend Developer
-[GitHub](https://github.com/KHALEDMO07) · [LinkedIn](https://www.linkedin.com/in/khaled-mohammed07)
-
 Graduation project, Faculty of Science, Minya University.
